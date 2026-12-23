@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171717">
+<title>K'NEX Manual Library</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><div class="mark">K</div><div><h1>K'NEX Manual Library</h1><p>Offline instruction library</p></div></div>
+  <label class="import-button" for="fileInput">＋ Import manuals</label>
+  <input id="fileInput" type="file" accept=".html,.htm,text/html" multiple hidden>
+</header>
+<main>
+  <section id="intro" class="intro">
+    <h2>Your manuals, all in one place.</h2>
+    <p>Import your saved SingleFile HTML manuals. They’ll be stored on this iPad and remain available offline.</p>
+  </section>
+  <div class="section-heading"><h2>My Manuals</h2><span id="count">0 manuals</span></div>
+  <div id="manualList" class="manual-list"></div>
+  <p id="empty" class="empty">No manuals yet. Tap <b>Import manuals</b> to add your HTML files.</p>
+</main>
+<div id="reader" class="reader" hidden>
+  <div class="reader-bar">
+    <button id="backButton" class="back">← Library</button>
+    <div id="readerTitle" class="reader-title"></div>
+    <button id="deleteButton" class="delete">Delete</button>
+  </div>
+  <iframe id="manualFrame" title="Instruction manual"></iframe>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
